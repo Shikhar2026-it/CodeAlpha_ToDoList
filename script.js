@@ -3,7 +3,7 @@ let taskInput = document.getElementById("task-input");
 let taskList = document.getElementById("task-list");
 let congratsMessage = document.getElementById("congratsMessage");
 
-// ➡️ Task add karna
+// ➡️ task add
 taskForm.addEventListener("submit", function (e) {
   e.preventDefault();
 
@@ -13,7 +13,7 @@ taskForm.addEventListener("submit", function (e) {
     let li = document.createElement("li");
     li.textContent = taskText;
 
-    // ✅ Click karne par task complete toggle hoga
+    // ✅ task complete toggle
     li.onclick = function () {
       li.classList.toggle("completed");
       checkAllTasks(); // har click ke baad check karo
@@ -24,7 +24,7 @@ taskForm.addEventListener("submit", function (e) {
   }
 });
 
-// ➡️ Check karna ki sab complete hue ya nahi
+// ➡️ Check 
 function checkAllTasks() {
   let tasks = document.querySelectorAll("#task-list li");
   if (tasks.length === 0) return;
@@ -43,7 +43,7 @@ function checkAllTasks() {
   }
 }
 
-// ➡️ Congratulations aur Party Popper
+// ➡️ Congratulations and Party Popper
 function showCongrats() {
   congratsMessage.style.display = "block";
 
@@ -61,3 +61,4 @@ function showCongrats() {
     setTimeout(() => confetti.remove(), 5000);
   }
 }
+
